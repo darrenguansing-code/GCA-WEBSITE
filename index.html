@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grace Christian Academy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cgaGreen: '#0f7a3e',
+            cgaLightGreen: '#def7e3'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-80 text-slate-800">
+  <header class="bg-white shadow-sm sticky top-0 z-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-4">
+        <div class="flex items-center gap-10">
+          <img src="img/logo.jpg" alt="Grace Christian Academy" class="h-12 w-12 rounded-full object-cover bg-green-100" />
+          <div>
+          <p class="text-xs uppercase tracking-[0.35em] text-slate-500">Grace Christian Academy of Cavite Inc.</p>
+          <h1 class="text-lg font-semibold text-cgaDark">Grace Christian Academy</h1>
+        </div>
+        </div>
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700">
+          <a href="#home" class="hover:text-cgaGreen">Home</a>
+          <a href="#about" class="hover:text-cgaGreen">About</a>
+          <a href="activities.html" class="hover:text-cgaGreen">Activities</a>
+          <a href="#contact" class="hover:text-cgaGreen">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <button class="rounded-full bg-cgaGreen px-5 py-2 text-sm font-semibold text-white shadow hover:bg-emerald-600">Login</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="home">
+    <section class="relative overflow-hidden bg-gradient-to-r from-cgaGreen via-emerald-600 to-teal-500 text-white">
+      <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+        <div class="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+          <div class="max-w-2xl">
+            <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cgaLightGreen">Admissions now open</p>
+            <h2 class="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">Discover a joyful preschool journey with faith, play, and learning.</h2>
+            <p class="mt-6 max-w-xl text-base leading-8 text-emerald-100">"For it is by grace you have been saved, through faith—and this is not from yourselves, it is the gift of God—not by works, so that no one can boast". <b>Ephesians 2:8-9(NIV)</b></p>
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a href="enroll.html" class="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-cgaGreen shadow hover:bg-slate-100">Enroll Now</a>
+              <a href="#videos" class="inline-flex items-center justify-center rounded-full border border-white/70 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm hover:bg-white/20">Watch Stories</a>
+            </div>
+            <div class="mt-8 inline-flex items-center gap-3 rounded-full bg-white/10 px-4 py-2 text-sm text-white">
+              <span class="inline-flex h-2.5 w-2.5 rounded-full bg-green-300"></span>
+              <strong>2026–2027 school year</strong>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="aspect-[3.7/3] overflow-hidden rounded-[32px] border border-white/20 shadow-2xl shadow-slate-900/20">
+              <img src="img/123.jpg" alt="CGA preschool collage" class="h-full w-full object-cover" />
+            </div>
+            <div class="absolute -bottom-6 right-6 hidden w-40 rounded-3xl border border-white/30 bg-white/90 p-4 text-slate-700 shadow-xl sm:block">
+              <p class="text-xs uppercase tracking-[0.35em] text-slate-500">Your child will</p>
+              <p class="mt-2 font-semibold">learn, play, create, and belong.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="grid gap-8 lg:grid-cols-3">
+        <div class="rounded-3xl bg-white p-8 shadow-lg">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cgaGreen">Who We Are</p>
+          <h3 class="mt-4 text-2xl font-bold text-slate-900">A caring Christian preschool community</h3>
+          <p class="mt-4 text-slate-600">Grace Christian Academy of Cavite Inc. Preschool Department is dedicated to guiding young learners ages 3 to 6 through joyful discovery, values-based instruction, and a faith-filled environment.</p>
+        </div>
+        <div class="rounded-3xl bg-white p-8 shadow-lg">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cgaGreen">Our Mission</p>
+          <h3 class="mt-4 text-2xl font-bold text-slate-900">Teach with love, faith, and excellence</h3>
+          <p class="mt-4 text-slate-600">We provide high-quality preschool education rooted in Christian values, academic readiness, strong character development, and a nurturing atmosphere.</p>
+        </div>
+        <div class="rounded-3xl bg-white p-8 shadow-lg">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cgaGreen">Why Parents Choose Us</p>
+          <h3 class="mt-4 text-2xl font-bold text-slate-900">A safe, joyful, and structured experience</h3>
+          <p class="mt-4 text-slate-600">Parents trust us for our caring teachers, meaningful learning activities, engaging community, and strong support for every child’s emotional and spiritual growth.</p>
+        </div>
+      </div>
+    </section>
+    <section id="videos" class="bg-cgaLightGreen/80 py-14">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cgaGreen">CGA Learning Story</p>
+            <h2 class="mt-2 text-3xl font-bold text-slate-900">Short video stories from campus</h2>
+            <p class="mt-3 max-w-2xl text-slate-700">Tap any clip below to play a preview of our learning activities, celebrations, and classroom moments.</p>
+          </div>
+          <div class="inline-flex rounded-full bg-white px-5 py-3 text-sm font-medium text-slate-700 shadow-sm">Tap to preview</div>
+        </div>
+        <div class="mt-10 grid gap-6 lg:grid-cols-[1.3fr_0.7fr]">
+          <div class="rounded-3xl bg-white p-6 shadow-lg">
+            <div class="relative overflow-hidden rounded-3xl border border-slate-200 bg-slate-900">
+              <video id="mainVideo" class="h-[420px] w-full bg-black object-cover" controls poster="img/video-poster.jpg">
+                <source src="videos/clip1.mp4" type="video/mp4">
+                Sorry, your browser does not support embedded videos.
+              </video>
+            </div>
+            <div class="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <h3 id="videoTitle" class="text-lg font-semibold text-slate-900">Morning prayer and circle time</h3>
+              <span id="videoStatus" class="text-sm text-slate-500">Tap a clip below to switch videos.</span>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-3">
+              <button class="video-btn rounded-2xl border border-slate-200 bg-slate-100 px-4 py-3 text-left text-sm font-medium text-slate-700 transition hover:bg-cgaGreen/10" data-video="videos/clip1.mp4" data-title="Morning prayer and circle time">Morning prayer and circle time</button>
+              <button class="video-btn rounded-2xl border border-slate-200 bg-slate-100 px-4 py-3 text-left text-sm font-medium text-slate-700 transition hover:bg-cgaGreen/10" data-video="videos/clip2.mp4" data-title="Creative art activity">Creative art activity</button>
+              <button class="video-btn rounded-2xl border border-slate-200 bg-slate-100 px-4 py-3 text-left text-sm font-medium text-slate-700 transition hover:bg-cgaGreen/10" data-video="videos/clip3.mp4" data-title="Outdoor learning adventure">Outdoor learning adventure</button>
+            </div>
+          </div>
+          <div class="space-y-6">
+            <div class="rounded-3xl bg-white p-6 shadow-lg">
+              <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cgaGreen">Quick facts</p>
+              <ul class="mt-4 space-y-3 text-slate-600">
+                <li class="flex items-start gap-3">
+                  <span class="mt-1 inline-flex h-2.5 w-2.5 rounded-full bg-cgaGreen"></span>
+                  <span>Play-based learning for preschoolers.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-1 inline-flex h-2.5 w-2.5 rounded-full bg-cgaGreen"></span>
+                  <span>Character development through stories and songs.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-1 inline-flex h-2.5 w-2.5 rounded-full bg-cgaGreen"></span>
+                  <span>Small classes with caring teachers.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="rounded-3xl bg-white p-6 shadow-lg">
+              <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cgaGreen">Featured story</p>
+              <h3 class="mt-4 text-xl font-bold text-slate-900">CGA Learning Story</h3>
+              <p class="mt-4 text-slate-600">See how young learners explore faith-based lessons, social skills, and creative play in a warm classroom community.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="grid gap-8 lg:grid-cols-2">
+        <div class="rounded-3xl bg-[radial-gradient(circle_at_top,_rgba(15,122,62,0.2),_transparent_73%)] p-8 shadow-lg">
+          <h2 class="text-3xl font-bold text-slate-900">About Us</h2>
+          <p class="mt-5 text-slate-600">Grace Christian Academy provides preschool education guided by Christian values and child-centered teaching. We focus on academic readiness, emotional safety, and spiritual encouragement so every child flourishes.</p>
+          <div class="mt-8 grid gap-4 sm:grid-cols-2">
+            <div class="rounded-3xl border border-slate-200 p-5">
+              <p class="text-sm uppercase tracking-[0.3em] text-cgaGreen">Safe space</p>
+              <p class="mt-3 text-slate-700">A caring environment where children can learn with confidence.</p>
+            </div>
+            <div class="rounded-3xl border border-slate-200 p-5">
+              <p class="text-sm uppercase tracking-[0.3em] text-cgaGreen">Support</p>
+              <p class="mt-3 text-slate-700">Strong parent partnerships and meaningful family communication.</p>
+            </div>
+            <div class="rounded-3xl border border-slate-200 p-5">
+              <p class="text-sm uppercase tracking-[0.3em] text-cgaGreen">Growth</p>
+              <p class="mt-3 text-slate-700">Engaging lessons that build literacy, creativity, and character.</p>
+            </div>
+            <div class="rounded-3xl border border-slate-200 p-5">
+              <p class="text-sm uppercase tracking-[0.3em] text-cgaGreen">Values</p>
+              <p class="mt-3 text-slate-700">Faith-filled teachings rooted in kindness, respect, and service.</p>
+            </div>
+          </div>
+        </div>
+        <div class="rounded-3xl bg-[radial-gradient(circle_at_top,_rgba(15,122,62,0.2),_transparent_73%)] p-8 shadow-lg">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cgaGreen">About the preschool</p>
+          <h3 class="mt-4 text-3xl font-bold text-slate-900">Small class size, big hearts</h3>
+          <p class="mt-5 text-slate-600">We support every child’s growth through hands-on activities, gentle guidance, and joyful community moments.</p>
+          <div class="mt-8 space-y-4">
+            <div class="rounded-3xl bg-white p-5 shadow-sm">
+              <p class="font-semibold text-slate-900">Faith and learning together</p>
+              <p class="mt-2 text-slate-600">Bible stories, worship songs, and values lessons are part of every week.</p>
+            </div>
+            <div class="rounded-3xl bg-white p-5 shadow-sm">
+              <p class="font-semibold text-slate-900">Proper facilities</p>
+              <p class="mt-2 text-slate-600">Safe indoor classroom spaces and outdoor play areas for exploration.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="bg-cgaGreen text-white">
+      <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+        <div class="grid gap-8 lg:grid-cols-2">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.3em] text-emerald-200">Contact Us</p>
+            <h2 class="mt-3 text-3xl font-bold">Reach out for admission details</h2>
+            <p class="mt-4 max-w-xl text-slate-100">Visit our campus or send a message to learn about enrollment, curriculum, and our preschool programs.</p>
+            <div class="mt-8 space-y-4 text-sm">
+                <div>
+                <p class="font-semibold">Contact Number</p>
+                <p class="text-emerald-100">0992-641-8526</p>
+              </div>
+              <div>
+                <p class="font-semibold">Email</p>
+                <p class="text-emerald-100">grace.cslife@gmail.com</p>
+              </div>
+              <div>
+                <p class="font-semibold">Facebook</p>
+                <p class="text-emerald-100">Grace Christian Academy of Cavite Inc.</p>
+              </div>
+              <div>
+                <p class="font-semibold">Address</p>
+                <p class="text-emerald-100">306, Purok 4, Barangay Cabuco, Trece Martires, Philippines, 4109</p>
+              </div>
+            </div>
+          </div>
+          <div class="rounded-3xl bg-white/10 p-8 shadow-2xl shadow-black/10 backdrop-blur">
+            <p class="text-sm font-semibold uppercase tracking-[0.3em] text-emerald-200">Find us here</p>
+            <h3 class="mt-3 text-2xl font-bold text-white">Google Map</h3>
+            <p class="mt-4 max-w-xl text-slate-100">See our campus location and get directions directly from Google Maps.</p>
+            <div class="mt-6 overflow-hidden rounded-3xl border border-white/20 bg-white/90">
+              <iframe
+                class="h-72 w-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=Grace Christian Academy of Cavite Inc.&output=embed"
+                aria-label="Grace Christian Academy map"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-slate-950 text-slate-400">
+    <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+      <p class="text-center text-sm">ALL RIGHTS RESERVED © 2026 GRACE CHRISTIAN ACADEMY</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

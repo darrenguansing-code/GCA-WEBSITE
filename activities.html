@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grace Christian Academy - Activities</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cgaGreen: '#0f7a3e',
+            cgaLightGreen: '#def7e3'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-100 text-slate-900">
+  <header class="bg-white shadow-sm sticky top-0 z-20">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+      <div class="flex items-center gap-4">
+        <img src="img/logo.jpg" alt="GCA Logo" class="h-14 w-14 rounded-full object-cover border border-slate-200" />
+        <div>
+          <p class="text-xs uppercase tracking-[0.35em] text-slate-500">Grace Christian Academy of Cavite Inc.</p>
+          <h1 class="text-lg font-semibold text-cgaDark">Grace Christian Academy</h1>
+        </div>
+      </div>
+      <nav class="hidden items-center gap-6 text-sm font-medium text-slate-700 md:flex">
+        <a href="index.html" class="hover:text-cgaGreen">Home</a>
+        <a href="activities.html" class="text-cgaGreen font-semibold">Activities</a>
+        <a href="enroll.html" class="hover:text-cgaGreen">Enroll Now</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button class="rounded-full bg-cgaGreen px-5 py-2 text-sm font-semibold text-white shadow hover:bg-emerald-600">Login</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="relative overflow-hidden bg-gradient-to-r from-cgaGreen via-emerald-600 to-teal-500 text-white">
+    <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <div class="inline-flex items-center rounded-full bg-white/10 px-4 py-2 text-sm uppercase tracking-[0.35em] text-slate-200 shadow-inner">
+          Exciting Learning
+        </div>
+        <h1 class="mt-6 text-5xl font-bold leading-tight tracking-tight sm:text-6xl">Daily Activities & Learning</h1>
+        <p class="mt-4 max-w-2xl mx-auto text-lg text-slate-200">Discover the joyful moments, creative play, and meaningful learning that happens every day at Grace Christian Academy.</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="bg-slate-100 text-slate-900">
+    <section class="overflow-hidden bg-gradient-to-b from-transparent to-blue-50/30 py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cgaGreen">Category 1</p>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900">Creative Arts & Expression</h2>
+          <p class="mt-3 max-w-2xl mx-auto text-slate-600">Through painting, drawing, and craft activities, children explore their imagination and develop fine motor skills while having fun.</p>
+        </div>
+        
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition bg-white">
+            <div class="h-48 bg-gradient-to-br from-pink-200 to-rose-300 flex items-center justify-center">
+              <div class="text-center">
+                <p class="text-6xl">🎨</p>
+                <p class="text-sm text-white font-semibold mt-2">Add Photo/Video Here</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Painting & Drawing</h3>
+              <p class="mt-2 text-sm text-slate-600">Children create beautiful artworks using various colors, textures, and techniques to express their creativity.</p>
+            </div>
+          </div>
+
+          <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition bg-white">
+            <div class="h-48 bg-gradient-to-br from-amber-200 to-yellow-300 flex items-center justify-center">
+              <div class="text-center">
+                <p class="text-6xl">✨</p>
+                <p class="text-sm text-white font-semibold mt-2">Add Photo/Video Here</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Crafts & Building</h3>
+              <p class="mt-2 text-sm text-slate-600">Hands-on craft projects and block building activities that enhance spatial awareness and problem-solving skills.</p>
+            </div>
+          </div>
+
+          <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition bg-white">
+            <div class="h-48 bg-gradient-to-br from-purple-200 to-violet-300 flex items-center justify-center">
+              <div class="text-center">
+                <p class="text-6xl">🎭</p>
+                <p class="text-sm text-white font-semibold mt-2">Add Photo/Video Here</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Dramatic Play & Role Play</h3>
+              <p class="mt-2 text-sm text-slate-600">Interactive pretend play scenarios where children explore different roles and develop social and communication skills.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="overflow-hidden bg-gradient-to-b from-transparent to-green-50/30 py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cgaGreen">Category 2</p>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900">Physical Development & Movement</h2>
+          <p class="mt-3 max-w-2xl mx-auto text-slate-600">Active games and movement activities that strengthen muscles, improve coordination, and promote healthy development.</p>
+        </div>
+        
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition bg-white">
+            <div class="h-48 bg-gradient-to-br from-orange-200 to-red-300 flex items-center justify-center">
+              <div class="text-center">
+                <p class="text-6xl">⚽</p>
+                <p class="text-sm text-white font-semibold mt-2">Add Photo/Video Here</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Outdoor Play & Sports</h3>
+              <p class="mt-2 text-sm text-slate-600">Running, jumping, playing with balls, and outdoor adventures that build gross motor skills and encourage active play.</p>
+            </div>
+          </div>
+
+          <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition bg-white">
+            <div class="h-48 bg-gradient-to-br from-blue-200 to-cyan-300 flex items-center justify-center">
+              <div class="text-center">
+                <p class="text-6xl">🤸</p>
+                <p class="text-sm text-white font-semibold mt-2">Add Photo/Video Here</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Dance & Movement Classes</h3>
+              <p class="mt-2 text-sm text-slate-600">Fun dance sessions and movement activities that improve rhythm, coordination, and boost confidence and joy.</p>
+            </div>
+          </div>
+
+          <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition bg-white">
+            <div class="h-48 bg-gradient-to-br from-green-200 to-emerald-300 flex items-center justify-center">
+              <div class="text-center">
+                <p class="text-6xl">🧗</p>
+                <p class="text-sm text-white font-semibold mt-2">Add Photo/Video Here</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Climbing & Obstacle Course</h3>
+              <p class="mt-2 text-sm text-slate-600">Safe climbing structures and fun obstacle courses that challenge balance, strength, and encourage children to try new skills.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="overflow-hidden bg-gradient-to-b from-transparent to-yellow-50/30 py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cgaGreen">Category 3</p>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900">Academic & Cognitive Learning</h2>
+          <p class="mt-3 max-w-2xl mx-auto text-slate-600">Engaging lessons and activities that build foundational skills in literacy, numeracy, colors, shapes, and critical thinking.</p>
+        </div>
+        
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition bg-white">
+            <div class="h-48 bg-gradient-to-br from-indigo-200 to-blue-300 flex items-center justify-center">
+              <div class="text-center">
+                <p class="text-6xl">📚</p>
+                <p class="text-sm text-white font-semibold mt-2">Add Photo/Video Here</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Reading & Storytelling</h3>
+              <p class="mt-2 text-sm text-slate-600">Interactive story time with colorful books, puppet shows, and storytelling circles that ignite a love of reading.</p>
+            </div>
+          </div>
+
+          <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition bg-white">
+            <div class="h-48 bg-gradient-to-br from-red-200 to-pink-300 flex items-center justify-center">
+              <div class="text-center">
+                <p class="text-6xl">🔢</p>
+                <p class="text-sm text-white font-semibold mt-2">Add Photo/Video Here</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Numbers & Math Fun</h3>
+              <p class="mt-2 text-sm text-slate-600">Playful math activities using songs, games, and manipulatives to learn counting, shapes, and basic number concepts.</p>
+            </div>
+          </div>
+
+          <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition bg-white">
+            <div class="h-48 bg-gradient-to-br from-teal-200 to-cyan-300 flex items-center justify-center">
+              <div class="text-center">
+                <p class="text-6xl">🔬</p>
+                <p class="text-sm text-white font-semibold mt-2">Add Photo/Video Here</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Science & Discovery</h3>
+              <p class="mt-2 text-sm text-slate-600">Hands-on science experiments and nature exploration where children learn about the world through observation and play.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="overflow-hidden bg-gradient-to-b from-transparent to-rose-50/30 py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cgaGreen">Category 4</p>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900">Social Skills & Faith Development</h2>
+          <p class="mt-3 max-w-2xl mx-auto text-slate-600">Character-building activities rooted in Christian values where children learn kindness, sharing, cooperation, and gratitude.</p>
+        </div>
+        
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition bg-white">
+            <div class="h-48 bg-gradient-to-br from-red-200 to-pink-300 flex items-center justify-center">
+              <div class="text-center">
+                <p class="text-6xl">🤝</p>
+                <p class="text-sm text-white font-semibold mt-2">Add Photo/Video Here</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Circle Time & Sharing</h3>
+              <p class="mt-2 text-sm text-slate-600">Group discussions, sharing personal stories, and taking turns speaking to develop communication and listening skills.</p>
+            </div>
+          </div>
+
+          <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition bg-white">
+            <div class="h-48 bg-gradient-to-br from-yellow-200 to-orange-300 flex items-center justify-center">
+              <div class="text-center">
+                <p class="text-6xl">⛪</p>
+                <p class="text-sm text-white font-semibold mt-2">Add Photo/Video Here</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Bible Stories & Prayer</h3>
+              <p class="mt-2 text-sm text-slate-600">Daily devotions, Bible storytelling, prayer time, and faith-building lessons rooted in Christian values and teachings.</p>
+            </div>
+          </div>
+
+          <div class="rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition bg-white">
+            <div class="h-48 bg-gradient-to-br from-green-200 to-emerald-300 flex items-center justify-center">
+              <div class="text-center">
+                <p class="text-6xl">❤️</p>
+                <p class="text-sm text-white font-semibold mt-2">Add Photo/Video Here</p>
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-slate-900">Kindness & Community Service</h3>
+              <p class="mt-2 text-sm text-slate-600">Activities teaching empathy, helping others, sharing with friends, and caring for their community and environment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cgaGreen">Sample Schedule</p>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900">A Typical Day at GCA</h2>
+          <p class="mt-3 max-w-2xl mx-auto text-slate-600">Here's what a joyful, structured day looks like at our preschool.</p>
+        </div>
+        
+        <div class="grid gap-8 lg:grid-cols-2">
+          <div>
+            <div class="mb-6 text-center lg:text-center">
+              <p class="text-slate-900 font-semibold uppercase tracking-[0.3em] text-cgaGreen">Morning Schedule</p>
+            </div>
+            <div class="rounded-3xl border border-slate-200 bg-gradient-to-br from-cgaLightGreen/20 to-blue-50 p-6 shadow-lg">
+              <div class="space-y-6">
+                <div class="flex gap-4">
+                  <div class="flex-shrink-0">
+                    <div class="flex h-10 w-10 items-center justify-center rounded-full bg-cgaGreen text-white font-bold text-sm">1</div>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-slate-900 text-sm">7:30 - 8:30 AM: Arrival & Morning Circle</h3>
+                    <p class="mt-1 text-slate-600 text-sm">Welcome song, prayer, pledge, and morning announcements to start the day with joy and purpose.</p>
+                  </div>
+                </div>
+
+                <div class="flex gap-4">
+                  <div class="flex-shrink-0">
+                    <div class="flex h-10 w-10 items-center justify-center rounded-full bg-cgaGreen text-white font-bold text-sm">2</div>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-slate-900 text-sm">8:30 - 9:15 AM: Literacy & Language</h3>
+                    <p class="mt-1 text-slate-600 text-sm">Letter recognition, phonics, storytelling, and reading activities tailored to each child's level.</p>
+                  </div>
+                </div>
+
+                <div class="flex gap-4">
+                  <div class="flex-shrink-0">
+                    <div class="flex h-10 w-10 items-center justify-center rounded-full bg-cgaGreen text-white font-bold text-sm">3</div>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-slate-900 text-sm">9:15 - 10:00 AM: Math & Numeracy</h3>
+                    <p class="mt-1 text-slate-600 text-sm">Counting games, shape recognition, number songs, and manipulative-based learning activities.</p>
+                  </div>
+                </div>
+
+                <div class="flex gap-4">
+                  <div class="flex-shrink-0">
+                    <div class="flex h-10 w-10 items-center justify-center rounded-full bg-cgaGreen text-white font-bold text-sm">4</div>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-slate-900 text-sm">10:00 - 10:30 AM: Snack & Rest Time</h3>
+                    <p class="mt-1 text-slate-600 text-sm">Nutritious snacks and quiet activities to recharge before outdoor play.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="mb-6 text-center lg:text-center">
+              <p class="text-slate-900 font-semibold uppercase tracking-[0.3em] text-cgaGreen">Afternoon Schedule</p>
+            </div>
+            <div class="rounded-3xl border border-slate-200 bg-gradient-to-br from-cgaLightGreen/20 to-blue-50 p-6 shadow-lg">
+              <div class="space-y-6">
+                <div class="flex gap-4">
+                  <div class="flex-shrink-0">
+                    <div class="flex h-10 w-10 items-center justify-center rounded-full bg-cgaGreen text-white font-bold text-sm">5</div>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-slate-900 text-sm">10:30 - 11:15 AM: Creative Arts & Play</h3>
+                    <p class="mt-1 text-slate-600 text-sm">Painting, drawing, crafts, and imaginative play time where creativity flourishes.</p>
+                  </div>
+                </div>
+
+                <div class="flex gap-4">
+                  <div class="flex-shrink-0">
+                    <div class="flex h-10 w-10 items-center justify-center rounded-full bg-cgaGreen text-white font-bold text-sm">6</div>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-slate-900 text-sm">11:15 AM - 12:00 PM: Outdoor Activities</h3>
+                    <p class="mt-1 text-slate-600 text-sm">Physical play, sports, games, and exploration in our safe outdoor learning environment.</p>
+                  </div>
+                </div>
+
+                <div class="flex gap-4">
+                  <div class="flex-shrink-0">
+                    <div class="flex h-10 w-10 items-center justify-center rounded-full bg-cgaGreen text-white font-bold text-sm">7</div>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-slate-900 text-sm">12:00 - 12:30 PM: Lunch & Conversation</h3>
+                    <p class="mt-1 text-slate-600 text-sm">Healthy lunch time with opportunities for social interaction and table manners practice.</p>
+                  </div>
+                </div>
+
+                <div class="flex gap-4">
+                  <div class="flex-shrink-0">
+                    <div class="flex h-10 w-10 items-center justify-center rounded-full bg-cgaGreen text-white font-bold text-sm">8</div>
+                  </div>
+                  <div>
+                    <h3 class="font-bold text-slate-900 text-sm">12:30 - 1:00 PM: Closing Circle & Prayer</h3>
+                    <p class="mt-1 text-slate-600 text-sm">Reflection, gratitude sharing, songs, prayer, and preparation for dismissal with joy and purpose.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="overflow-hidden bg-gradient-to-b from-slate-50 to-cgaLightGreen/20 py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-cgaGreen">Parent Information</p>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900">Why These Activities Matter</h2>
+          <p class="mt-3 max-w-2xl mx-auto text-slate-600">Each activity is thoughtfully designed to support your child's holistic development.</p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2">
+          <div class="rounded-3xl border border-slate-200 bg-white p-8 shadow-md">
+            <div class="flex items-start gap-4">
+              <div class="text-4xl">🧠</div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-lg">Cognitive Development</h3>
+                <p class="mt-2 text-slate-600">Learning through play strengthens problem-solving skills, memory, and the ability to think creatively and critically.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-3xl border border-slate-200 bg-white p-8 shadow-md">
+            <div class="flex items-start gap-4">
+              <div class="text-4xl">💪</div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-lg">Physical Health</h3>
+                <p class="mt-2 text-slate-600">Active play and movement activities build strong muscles, coordination, and establish healthy habits for life.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-3xl border border-slate-200 bg-white p-8 shadow-md">
+            <div class="flex items-start gap-4">
+              <div class="text-4xl">❤️</div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-lg">Emotional Well-being</h3>
+                <p class="mt-2 text-slate-600">Safe spaces for self-expression and supportive relationships help children develop confidence and emotional resilience.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-3xl border border-slate-200 bg-white p-8 shadow-md">
+            <div class="flex items-start gap-4">
+              <div class="text-4xl">🤗</div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-lg">Social Skills</h3>
+                <p class="mt-2 text-slate-600">Group activities teach sharing, cooperation, turn-taking, and empathy—essential skills for healthy relationships.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-3xl border border-slate-200 bg-white p-8 shadow-md">
+            <div class="flex items-start gap-4">
+              <div class="text-4xl">✨</div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-lg">Creativity & Imagination</h3>
+                <p class="mt-2 text-slate-600">Arts, dramatic play, and open-ended exploration encourage self-expression and divergent thinking.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-3xl border border-slate-200 bg-white p-8 shadow-md">
+            <div class="flex items-start gap-4">
+              <div class="text-4xl">✝️</div>
+              <div>
+                <h3 class="font-bold text-slate-900 text-lg">Spiritual Growth</h3>
+                <p class="mt-2 text-slate-600">Faith-based activities and Christian values help children develop a strong moral foundation rooted in love and kindness.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="bg-cgaGreen text-white py-14">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl font-bold">Ready to See Your Child Thrive?</h2>
+      <p class="mt-4 max-w-2xl mx-auto text-emerald-100">Join our Grace Christian Academy community and give your child a joyful, nurturing, and enriching preschool experience.</p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="enroll.html#contact" class="inline-flex items-center justify-center rounded-full bg-white px-8 py-3 text-sm font-semibold text-cgaGreen shadow hover:bg-slate-300 scroll-behavior:smooth">Visit Our Campus</a>
+        <a href="enroll.html" class="inline-flex items-center justify-center rounded-full border border-white/30 bg-white/10 px-8 py-3 text-sm font-semibold text-white transition hover:bg-white/20">Enroll Today</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-950 text-slate-400">
+    <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+      <p class="text-center text-sm">ALL RIGHTS RESERVED © 2026 GRACE CHRISTIAN ACADEMY</p>
+    </div>
+  </footer>
+</body>
+</html>
